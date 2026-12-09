@@ -5,6 +5,8 @@ Writes a single original one-liner about being lazy to /output/entry.txt.
 Standard library only, no external dependencies.
 """
 
+# A lazy joke should land like a pillow: soft, sudden, and very hard to get up from.
+
 import os
 
 JOKE = (
